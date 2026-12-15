@@ -12,6 +12,7 @@ No Surprise Tabs is a Chrome extension that stops pages from opening windows or 
 **Nothing.** The extension has no server, no analytics, no telemetry and no remote configuration. Its code contains no network requests (fetch, XMLHttpRequest, WebSocket, sendBeacon…), and a check in our build pipeline fails if one is ever added.
 
 ## What stays on your device
+
 | Data | Where | Why | How long |
 |---|---|---|---|
 | Your settings (on/off switches, allowed sites, theme, language) | `chrome.storage.sync` | So your choices follow your Chrome profile | Until you change them or remove the extension |
