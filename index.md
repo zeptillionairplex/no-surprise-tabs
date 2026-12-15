@@ -9,7 +9,7 @@ _Last updated: 2026-12-15 · applies to version 0.1.0 and later until this page 
 No Surprise Tabs is a Chrome extension that stops pages from opening windows or tabs you did not ask for (pop-ups, pop-unders), from swapping the tab you were on for another site (tab-unders), and from catching your click with an invisible layer. It is designed to collect nothing.
 
 ## What we collect
-**Nothing.** The extension has no server, no analytics, no telemetry and no remote configuration. Its code contains no network requests (fetch, XMLHttpRequest, WebSocket, sendBeacon…), and a check in our build pipeline fails if one is ever added.
+**Nothing leaves your browser.** The extension has no server, no analytics, no telemetry and no remote configuration. Its code contains no network requests (fetch, XMLHttpRequest, WebSocket, sendBeacon…), and a check in our build pipeline fails if one is ever added. A few items, listed below, are kept inside your browser only so the extension can work; this includes brief web-history data (addresses of blocked windows and of the page you were on).
 
 ## What stays on your device
 
