@@ -18,7 +18,7 @@ No Surprise Tabs is a Chrome extension that stops pages from opening windows or 
 | Your settings (on/off switches, allowed sites, theme, language) | `chrome.storage.sync` | So your choices follow your Chrome profile | Until you change them or remove the extension |
 | Number of blocked items (a single total) | `chrome.storage.local` | The count shown in the popup | Until you remove the extension |
 | A copy of your settings in the form the page scripts read (includes your allowed sites) | `chrome.storage.local` | Lets protection start before a page's own scripts run | Replaced whenever settings change; removed with the extension |
-| The last 20 blocked items across your open tabs (address of the blocked window, reason, tab number) and a count per open tab | `chrome.storage.session` | The "recently blocked" list, "open once" button and the toolbar number | A tab's entries are removed when you close it; everything is cleared when you close the browser |
+| The last 20 blocked items across your open tabs (address of the blocked window, reason, time, tab number) and a count per open tab | `chrome.storage.session` | The "recently blocked" list, "open once" button and the toolbar number | A tab's entries are removed when you close it; everything is cleared when you close the browser |
 | For a few seconds after a link opens a new tab: the address of the page you were on | `chrome.storage.session` | So a hijacked tab can be sent back to that page (tab-under protection) | Used for about 10 seconds, then discarded at the next tab event; cleared when you close the browser |
 
 `chrome.storage.sync` is synchronised by Google Chrome between your own signed-in browsers under Google's terms; we never receive it.
